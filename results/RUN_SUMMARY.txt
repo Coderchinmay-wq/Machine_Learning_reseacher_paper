@@ -1,0 +1,22 @@
+All metrics in model_comparison_synthetic.csv are from simulated data generated with seed 20261129.
+They are a software demonstration only, not evidence of real hospital forecast performance.
+
+ horizon_days     feature_set                model  MAE_beds  RMSE_beds  WAPE_percent  peak_recall_at_train_p90  n_test
+            1 event_augmented HistGradientBoosting 13.373712  16.688187      1.792663                  0.000000     160
+            1 event_augmented          Persistence 15.125000  18.597715      2.027412                  0.333333     160
+            1 event_augmented         RandomForest 15.556800  19.565237      2.085292                  0.000000     160
+            1  occupancy_only          Persistence 15.125000  18.597715      2.027412                  0.333333     160
+            1  occupancy_only HistGradientBoosting 18.046097  23.010793      2.418967                  0.000000     160
+            1  occupancy_only         RandomForest 18.634869  23.677749      2.497888                  0.000000     160
+            3 event_augmented HistGradientBoosting 23.129420  29.103814      3.100355                  0.000000     160
+            3 event_augmented         RandomForest 24.420908  29.671181      3.273471                  0.000000     160
+            3 event_augmented          Persistence 28.500000  34.463568      3.820247                  0.000000     160
+            3  occupancy_only HistGradientBoosting 24.779360  33.240634      3.321519                  0.000000     160
+            3  occupancy_only         RandomForest 28.073130  36.602201      3.763028                  0.000000     160
+            3  occupancy_only          Persistence 28.500000  34.463568      3.820247                  0.000000     160
+            7 event_augmented HistGradientBoosting 27.422088  35.532622      3.675914                  0.000000     159
+            7 event_augmented          Persistence 31.125786  39.928316      4.172393                  0.000000     159
+            7 event_augmented         RandomForest 31.830461  41.295578      4.266854                  0.000000     159
+            7  occupancy_only          Persistence 31.125786  39.928316      4.172393                  0.000000     159
+            7  occupancy_only HistGradientBoosting 32.204226  41.934921      4.316957                  0.000000     159
+            7  occupancy_only         RandomForest 38.284371  48.901053      5.131997                  0.000000     159
